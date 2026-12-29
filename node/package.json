@@ -1,0 +1,1 @@
+{"description":"Live spot basket bot for predicted.gg (make.fun predicted-crypto-week-02)","engines":{"node":">=22"},"name":"bassac-slow-current-crypto","private":true,"scripts":{"bind":"node bind.mjs","bot":"node bot.mjs","supervisor":"node supervisor.mjs"},"type":"module","version":"1.0.0"}
