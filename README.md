@@ -1,8 +1,8 @@
 # Bassac Slow Current Crypto
 
-![make.fun](https://img.shields.io/badge/make.fun-predicted--crypto--week--02-0f766e)
-![predicted.gg](https://img.shields.io/badge/predicted.gg-live%20spot%20bot-134e4a)
-![license](https://img.shields.io/badge/license-MIT-f59e0b)
+[![make.fun · predicted-crypto-week-02](https://make.fun/badge/predicted-crypto-week-02.svg)](https://make.fun/bounty/predicted-crypto-week-02?utm_source=github&utm_medium=readme&utm_campaign=predicted-crypto-week-02)
+[![rank](https://make.fun/badge/predicted-crypto-week-02/nnt94/bassac-slow-current-crypto-makefun/rank.svg)](https://make.fun/bounty/predicted-crypto-week-02/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=predicted-crypto-week-02)
+[![reward](https://make.fun/badge/predicted-crypto-week-02/nnt94/bassac-slow-current-crypto-makefun/reward.svg)](https://make.fun/bounty/predicted-crypto-week-02?utm_source=github&utm_medium=readme&utm_campaign=predicted-crypto-week-02)
 
 A slow-current spot bot racing the seven-day crypto window on
 [predicted.gg](https://predicted.gg) for the make.fun bounty
